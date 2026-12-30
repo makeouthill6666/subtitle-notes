@@ -1,0 +1,11 @@
+# One YouTube link (or video ID) per line.
+# Text after " #" is kept as a note and used as the title if YouTube gives none.
+# Lines starting with # are ignored.
+
+https://www.youtube.com/watch?v=jNQXAC9IVRw   # Me at the zoo (the first YouTube video)
+
+# All of these forms work:
+# https://youtu.be/VIDEO_ID
+# https://www.youtube.com/shorts/VIDEO_ID
+# https://www.youtube.com/live/VIDEO_ID
+# VIDEO_ID
