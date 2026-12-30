@@ -7,7 +7,7 @@ name = "subtitle-notes"
 version = "0.1.0"
 description = "Turn public YouTube subtitles into readable Markdown study notes."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Daeyeong Kim" }]
 keywords = ["youtube", "subtitles", "transcript", "notes", "study", "markdown", "cli"]

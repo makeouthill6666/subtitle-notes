@@ -27,7 +27,7 @@ links.txt  ──►  subnotes fetch  ──►  notes/001_영상-제목_VIDEOID
 
 ## 설치
 
-파이썬 3.9 이상이 필요해요.
+파이썬 3.10 이상이 필요해요.
 
 ```bash
 git clone https://github.com/makeouthill6666/subtitle-notes.git

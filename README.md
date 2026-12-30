@@ -31,7 +31,7 @@ links.txt  ──►  subnotes fetch  ──►  notes/001_Talk-title_VIDEOID.md
 
 ## Install
 
-Python 3.9 or newer.
+Python 3.10 or newer.
 
 ```bash
 git clone https://github.com/makeouthill6666/subtitle-notes.git
